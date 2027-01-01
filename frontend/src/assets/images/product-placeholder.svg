@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Placeholder Product Image — Replace with Client Drive Asset">
+  <rect width="800" height="600" fill="#F3EDE1"/>
+  <rect x="24" y="24" width="752" height="552" rx="6" fill="none" stroke="#D8C3A5" stroke-width="2"/>
+  <circle cx="400" cy="245" r="56" fill="#FFFFFF" stroke="#8B6B45" stroke-width="2"/>
+  <path d="M400 208 C414 226 414 252 400 272 C386 252 386 226 400 208 Z" fill="none" stroke="#8B6B45" stroke-width="2"/>
+  <path d="M368 276 C386 286 414 286 432 276" fill="none" stroke="#8B6B45" stroke-width="2" stroke-linecap="round"/>
+  <text x="400" y="348" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#332D27">Shiva Sadhana Store</text>
+  <text x="400" y="382" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#756D63">Product Image Placeholder — Replace with Client Asset</text>
+</svg>

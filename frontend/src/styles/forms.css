@@ -1,0 +1,371 @@
+/**
+ * Shiva Sadhana — Forms & Shraddha Kriya Price Calculator Styles
+ */
+
+.ss-form-card {
+  background: var(--ss-white);
+  border: 1px solid var(--ss-border-soft);
+  border-radius: var(--ss-radius);
+  padding: 38px;
+  box-shadow: var(--ss-shadow-sm);
+}
+
+.ss-form-header {
+  margin-bottom: 28px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--ss-border-soft);
+}
+
+.ss-form-header h2,
+.ss-form-header h3 {
+  margin-bottom: 6px;
+}
+
+.ss-form-header p {
+  color: var(--ss-muted);
+  margin: 0;
+  font-size: 0.94rem;
+}
+
+.ss-form-section {
+  margin-bottom: 30px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--ss-border-soft);
+}
+
+.ss-form-section:last-of-type {
+  border-bottom: none;
+  margin-bottom: 16px;
+}
+
+.ss-form-section-title {
+  font-family: var(--ss-font-serif);
+  font-size: 1.15rem;
+  color: var(--ss-earth-dark);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ss-section-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3px 12px;
+  border-radius: var(--ss-radius-pill);
+  background: var(--ss-ivory-alt);
+  border: 1px solid rgba(46, 90, 107, 0.22);
+  font-family: var(--ss-font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ss-earth);
+}
+
+.ss-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 22px;
+}
+
+.ss-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.ss-field-full {
+  grid-column: 1 / -1;
+}
+
+.ss-field label {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--ss-dark);
+  margin-bottom: 7px;
+}
+
+.ss-req {
+  color: var(--ss-error);
+  margin-left: 2px;
+}
+
+.ss-field input[type='text'],
+.ss-field input[type='email'],
+.ss-field input[type='tel'],
+.ss-field input[type='url'],
+.ss-field input[type='number'],
+.ss-field input[type='date'],
+.ss-field input[type='password'],
+.ss-field select,
+.ss-field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  line-height: 1.45;
+  border: 1px solid var(--ss-border);
+  border-radius: var(--ss-radius-sm);
+  background-color: var(--ss-ivory);
+  color: var(--ss-dark);
+  font-family: var(--ss-font-sans);
+  font-size: 0.94rem;
+  transition: border-color var(--ss-transition), background-color var(--ss-transition), box-shadow var(--ss-transition);
+}
+
+.ss-field select {
+  height: auto;
+  min-height: 46px;
+}
+
+.ss-field input:focus,
+.ss-field select:focus,
+.ss-field textarea:focus {
+  outline: none;
+  background-color: var(--ss-white);
+  border-color: var(--ss-earth);
+  box-shadow: 0 0 0 3px rgba(46, 90, 107, 0.14);
+}
+
+.ss-field input.is-invalid,
+.ss-field select.is-invalid,
+.ss-field textarea.is-invalid {
+  border-color: var(--ss-error);
+  background-color: var(--ss-error-bg);
+}
+
+.ss-field-error {
+  display: none;
+  color: var(--ss-error);
+  font-size: 0.79rem;
+  margin-top: 5px;
+}
+
+.ss-field.has-error .ss-field-error {
+  display: block;
+}
+
+/* Checkboxes & Radio Options */
+.ss-choice-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.ss-choice-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ss-choice-item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  background: var(--ss-ivory);
+  border: 1px solid var(--ss-border);
+  border-radius: var(--ss-radius-sm);
+  cursor: pointer;
+  transition: border-color var(--ss-transition), background-color var(--ss-transition), box-shadow var(--ss-transition);
+}
+
+.ss-choice-item:hover {
+  border-color: var(--ss-earth);
+  background: var(--ss-white);
+  box-shadow: 0 4px 12px rgba(46, 90, 107, 0.06);
+}
+
+.ss-choice-left {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.ss-choice-left input[type='checkbox'],
+.ss-choice-left input[type='radio'] {
+  margin-top: 4px;
+  accent-color: var(--ss-earth);
+  width: 17px;
+  height: 17px;
+  cursor: pointer;
+}
+
+.ss-choice-price {
+  font-family: var(--ss-font-serif);
+  font-weight: 600;
+  color: var(--ss-earth);
+  white-space: nowrap;
+}
+
+.ss-other-specify-wrap {
+  margin-top: 12px;
+}
+
+/* Alerts */
+.ss-alert {
+  padding: 16px 20px;
+  border-radius: var(--ss-radius-sm);
+  margin-bottom: 22px;
+  font-size: 0.94rem;
+  border: 1px solid transparent;
+}
+
+.ss-alert-success {
+  background: var(--ss-success-bg);
+  border-color: #B4DEC7;
+  color: var(--ss-success);
+}
+
+.ss-alert-error {
+  background: var(--ss-error-bg);
+  border-color: #E7B8B8;
+  color: var(--ss-error);
+}
+
+.ss-form-note {
+  background: var(--ss-ivory-alt);
+  border: 1px solid var(--ss-border-soft);
+  border-radius: var(--ss-radius-sm);
+  padding: 12px 16px;
+  font-size: 0.88rem;
+  color: var(--ss-dark);
+  margin: 18px 0;
+}
+
+.ss-form-submit-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.ss-btn[disabled] {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* Honeypot Spam Field */
+.ss-hp-field {
+  position: absolute !important;
+  left: -9999px !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+/* Shraddha Kriya Two-Column Calculator Layout */
+.ss-shraddha-layout {
+  display: grid;
+  grid-template-columns: 1.45fr 0.85fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.ss-calc-summary {
+  position: sticky;
+  top: 104px;
+  background: linear-gradient(180deg, #FFFFFF 0%, #F3F7F9 100%);
+  border: 1px solid rgba(46, 90, 107, 0.25);
+  border-top: 4px solid var(--ss-earth);
+  border-radius: var(--ss-radius);
+  padding: 28px;
+  box-shadow: var(--ss-shadow-md);
+}
+
+.ss-calc-title {
+  font-family: var(--ss-font-serif);
+  font-size: 1.32rem;
+  margin-bottom: 6px;
+  color: var(--ss-dark);
+}
+
+.ss-calc-subtitle {
+  font-size: 0.85rem;
+  color: var(--ss-muted);
+  margin-bottom: 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--ss-border-soft);
+}
+
+.ss-calc-items {
+  list-style: none;
+  margin: 0 0 18px;
+  padding: 0;
+}
+
+.ss-calc-items li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px dashed var(--ss-border);
+  font-size: 0.92rem;
+}
+
+.ss-calc-empty {
+  color: var(--ss-muted);
+  font-style: italic;
+}
+
+.ss-calc-total-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding-top: 14px;
+  border-top: 2px solid rgba(46, 90, 107, 0.22);
+  margin-bottom: 16px;
+}
+
+.ss-calc-total-label {
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--ss-dark);
+}
+
+.ss-calc-total-value {
+  font-family: var(--ss-font-serif);
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--ss-earth);
+}
+
+.ss-calc-disclaimer {
+  font-size: 0.8rem;
+  color: var(--ss-muted);
+  background: var(--ss-white);
+  border: 1px solid var(--ss-border-soft);
+  border-radius: var(--ss-radius-sm);
+  padding: 12px 14px;
+  line-height: 1.55;
+}
+
+.ss-shraddha-layout > *,
+.ss-form-grid > * {
+  min-width: 0;
+}
+
+@media (max-width: 960px) {
+  .ss-shraddha-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .ss-calc-summary {
+    position: static;
+  }
+}
+
+@media (max-width: 640px) {
+  .ss-form-card {
+    padding: 20px;
+  }
+
+  .ss-form-grid,
+  .ss-choice-grid {
+    grid-template-columns: 1fr;
+  }
+}

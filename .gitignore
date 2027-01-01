@@ -1,0 +1,43 @@
+# ==============================================================================
+# Shiva Sadhana — Git Ignore Rules
+# ==============================================================================
+
+# Dependencies
+node_modules/
+.npm/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# SQLite database files & dumps
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.sql.gz
+*.sql.zip
+database/dumps/
+
+# Raw uploaded archive backups (runtime uploads folder; served assets live in frontend/public/assets/)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Build & logs
+frontend/dist/
+dist/
+build/
+*.log
+
+# OS & Editor temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*.tmp
+*.bak
+.vscode/
+.idea/
